@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.log
+mode.txt
+powertray.pid
+*.bmp
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

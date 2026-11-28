@@ -1,0 +1,15 @@
+#include <winresrc.h>
+
+/* 品牌标：exe / 桌面 / 开始菜单 */
+1 ICON "icons\\powertray.ico"
+8 ICON "icons\\powertray-lightbg.ico"
+
+/* 托盘：深色任务栏 */
+2 ICON "icons\\power-g.ico"
+3 ICON "icons\\power-b.ico"
+4 ICON "icons\\power-n.ico"
+
+/* 托盘：浅色任务栏 */
+5 ICON "icons\\power-g-lightbg.ico"
+6 ICON "icons\\power-b-lightbg.ico"
+7 ICON "icons\\power-n-lightbg.ico"
